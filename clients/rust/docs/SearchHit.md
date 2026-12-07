@@ -1,0 +1,16 @@
+# SearchHit
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**pid** | **i32** |  | 
+**tid** | **i32** |  | 
+**subject** | **String** |  | 
+**username** | **String** |  | 
+**dateline** | **i64** |  | 
+**rank** | **f32** |  | 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+

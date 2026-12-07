@@ -1,0 +1,23 @@
+{
+  "name": "rbb-sdk",
+  "version": "0.1.0",
+  "description": "OpenAPI client for rbb-sdk",
+  "author": "OpenAPI-Generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lookatme01/rbb-sdk.git"
+  },
+  "main": "./dist/index.js",
+  "typings": "./dist/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.esm.json",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^4.0 || ^5.0"
+  },
+  "private": true,
+  "license": "UNLICENSED"
+}
